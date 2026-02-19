@@ -1,0 +1,31 @@
+
+        .card {
+            background: linear-gradient(135deg, #1f2937 0%, #111827 100%);
+            border-radius: 0.75rem;
+            padding: 1.5rem;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3);
+            border: 1px solid #374151;
+        }
+        .loading-pulse > div {
+            animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+        }
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.5; }
+        }
+        .whale-alert-flash {
+            animation: flash 2s ease-in-out infinite;
+        }
+        @keyframes flash {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.7; }
+        }
+        .time-btn.active {
+            background-color: #4f46e5;
+        }
+        .heatmap-item {
+            transition: transform 0.2s;
+        }
+        .heatmap-item:hover {
+            transform: scale(1.05);
+        }
